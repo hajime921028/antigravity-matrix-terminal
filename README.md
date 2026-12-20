@@ -16,14 +16,26 @@ A classic CRT phosphor-green **Matrix Terminal** UI theme plugin for Google Anti
 
 Clone this repository directly into your Antigravity plugins directory:
 
-### macOS / Linux
+### Quick Install with GitHub CLI (`gh`)
 
+**macOS / Linux:**
+```bash
+gh repo clone hajime921028/antigravity-matrix-terminal ~/.gemini/config/plugins/matrix-terminal
+```
+
+**Windows (PowerShell):**
+```powershell
+gh repo clone hajime921028/antigravity-matrix-terminal "$env:USERPROFILE\.gemini\config\plugins\matrix-terminal"
+```
+
+### Standard Install with `git`
+
+**macOS / Linux:**
 ```bash
 git clone https://github.com/hajime921028/antigravity-matrix-terminal.git ~/.gemini/config/plugins/matrix-terminal
 ```
 
-### Windows (PowerShell)
-
+**Windows (PowerShell):**
 ```powershell
 git clone https://github.com/hajime921028/antigravity-matrix-terminal.git "$env:USERPROFILE\.gemini\config\plugins\matrix-terminal"
 ```
