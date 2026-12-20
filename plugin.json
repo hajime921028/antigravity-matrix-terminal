@@ -1,0 +1,16 @@
+{
+  "name": "matrix-terminal",
+  "displayName": "Matrix Terminal",
+  "version": "1.0.0",
+  "description": "Classic CRT phosphor-green Matrix terminal UI theme with animated SVG digital rain wallpapers for Home and Chat.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "hajime921028",
+    "url": "https://github.com/hajime921028"
+  },
+  "homepage": "https://github.com/hajime921028/antigravity-matrix-terminal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hajime921028/antigravity-matrix-terminal.git"
+  }
+}
